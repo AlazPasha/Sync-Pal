@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How sharing works · Sync Pal</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.55 system-ui, sans-serif; background: #fcfafb; color: #201d24; --muted: #625d68; --accent: #a82350; }
+    @media (prefers-color-scheme: dark) {
+      :root { background: #18191c; color: #f7f7f8; --muted: #c4bec7; --accent: #ffadc9; }
+    }
+    main { max-width: 40rem; margin: 0 auto; padding: clamp(1rem, 5vw, 4rem) 1rem; }
+    header { display: flex; align-items: center; gap: .55rem; color: var(--accent); font-size: .95rem; font-weight: 750; }
+    h1 { font-size: clamp(1.85rem, 6vw, 2.55rem); line-height: 1.15; letter-spacing: -.04em; margin: .35em 0; }
+    h2 { font-size: 1.15rem; letter-spacing: -.02em; margin: 1.4em 0 .25rem; }
+    p { color: var(--muted); margin: .45rem 0; }
+    strong { color: inherit; }
+    .intro { font-size: 1.1rem; color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="36" height="36" viewBox="0 0 128 128" aria-hidden="true">
+        <path fill="#da4570" d="M98 43Q118 11 119 31L114 53Q130 38 127 54L119 68Q135 72 121 80L98 89ZM30 43Q10 11 9 31L14 53Q-2 38 1 54L9 68Q-7 72 7 80L30 89Z"/>
+        <rect x="17" y="28" width="94" height="77" rx="37" fill="#ff9dbd"/>
+        <circle cx="37" cy="60" r="6" fill="#2e1121"/><circle cx="91" cy="60" r="6" fill="#2e1121"/>
+        <path stroke="#2e1121" fill="none" stroke-width="6" stroke-linecap="round" d="M52 72q12 12 24 0"/>
+      </svg>
+      Sync Pal · Privacy
+    </header>
+    <h1>How sharing works</h1>
+    <p class="intro">You can watch together without a Sync Pal account. Chat is end-to-end encrypted, and Sync Pal has no analytics.</p>
+    <p><strong>Sync Pal does not sell, rent, or use your data for advertising, profiling, or analytics.</strong> Data is handled only as needed to run your watch room.</p>
+
+    <h2>Who can read your chat?</h2>
+    <p>Your browser sends messages directly to the people in your room. <strong>We don’t collect or store your conversations on our servers.</strong></p>
+    <p>Anyone with the current invite can join an unlocked room, read new messages and save copies. Share the invite only with people you trust.</p>
+
+    <h2>What happens when I open an invite link?</h2>
+    <p>On recognized video pages, the shared link places the private code after the # in the URL so your browser excludes it from the web request. Sync Pal requests access to primevideo.com, netflix.com and crunchyroll.com by default to recognize invites on page load, and can do the same on other supported video sites after you grant site access (or when you open Sync Pal on that tab). Sync Pal removes the code from the address bar when detected. Browsers, page scripts, other extensions or messaging apps may still see or save the full link. Share it privately.</p>
+    <p>Sync Pal asks before joining unless you enable automatic joining for that site. When enabled, opening an invite on that site can connect you to strangers and reveal your IP address without another prompt. You can turn it off in Settings under Privacy. Use a code instead if you prefer to keep it separate from the URL.</p>
+
+    <h2>What if someone shares my invite?</h2>
+    <p>The host can lock the room or replace an invite. Either action cancels unfinished joins. People already in the room stay connected. Removing someone changes the invite and the private room key. Friends who were offline need a new invite. These controls can’t take back information already shared.</p>
+
+    <h2>What does the room see?</h2>
+    <p>Other viewers see your name and avatar. Your player shares its position, speed and actions, including when you pause, skip, buffer or watch an ad. You can use a nickname.</p>
+    <p>Sync Pal sends a code based on the video address to check that everyone is watching the same thing. For recognized videos, it can also share the title and link. With episode following enabled, starting a different video in the synced tab can move other viewers to that video on the same site. A change to another site asks viewers before opening the new link. Everyone plays their own stream. Sync Pal doesn’t send your video, audio or streaming account credentials to the room.</p>
+
+    <h2>Who can see your IP address?</h2>
+    <p>Sync Pal doesn’t display your IP address. The signal bars show how long a reply takes. Browsers connecting directly can learn each other’s internet addresses, even while joining. Encryption protects what you say, but it can’t hide where to send it.</p>
+    <p>Your browser creates a temporary identity for the room. The invite includes the host’s public identifier so your browser can check who answers. The host shares a list of admitted temporary identifiers with room members so they can check who belongs in the room. Locking a room stops new invite connections. It doesn’t hide your address from existing members.</p>
+    <p>Google and Cloudflare help your browser find its internet address. Public services called Nostr relays pass along encrypted instructions so the browsers can connect. Your chat messages don’t go through these services.</p>
+    <p>These services can see your IP address and when you connect. Relays also see a room identifier. Each service decides what connection records to keep and for how long.</p>
+
+    <h2>What stays on your device?</h2>
+    <p>Sync Pal saves your name, avatar and settings in your browser. It keeps recent chat and activity in memory while you’re in a room. When you leave, it clears that history on your device. This doesn’t erase copies other people saved. Your browser history and clipboard may keep links or invites.</p>
+
+    <h2>Your choices</h2>
+    <p>Opening the popup can read the selected video tab locally. Only approved video sites can get persistent access for following episodes. On other HTTPS sites you select the tab yourself. Starting or joining a room starts sharing, including when you join by pasting an invite. Closing the popup leaves the connection active. Select <strong>Leave room</strong> to stop sharing. You can turn off automatic episode changes in Settings and revoke site access in your browser.</p>
+    <p>On a normal Firefox installation, you can accept the required data uses or cancel installation. You can remove the extension at any time in your browser’s add-on manager.</p>
+
+    <h2>Questions &amp; updates</h2>
+    <p>For privacy questions or support, use the developer contact listed on Sync Pal’s Chrome Web Store or Firefox Add-ons listing.</p>
+    <p>Last updated: December 20, 2026 (Sync Pal 0.34.0)</p>
+  </main>
+</body>
+</html>
